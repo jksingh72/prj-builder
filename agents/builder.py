@@ -13,7 +13,7 @@ from tools.builder_tools import (
 
 def get_builder_executor(api_key):
     # Load the constant prompt
-    prompt_path = Path("prompts/builder.txt")
+    prompt_path = Path("prompts/builder.md")
     with open(prompt_path, "r") as f:
         system_instructions = f.read()
 

@@ -17,4 +17,5 @@ dependencies = [
 members = [
     "App-created/app-20260221-xyz",
     "App-created/app-20231005-person-data-app",
+    "App-created/app-20260225-stock-info",
 ]

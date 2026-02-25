@@ -5,7 +5,7 @@ from tools.designer_tools import create_design_document, list_projects
 
 def get_architect_executor(api_key):
     # Load the constant prompt
-    prompt_path = Path("prompts/architect.txt")
+    prompt_path = Path("prompts/architect.md")
     with open(prompt_path, "r") as f:
         system_instructions = f.read()
 
