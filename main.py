@@ -2,7 +2,7 @@ import os
 import gradio as gr
 from pathlib import Path
 from dotenv import load_dotenv
-from langchain_core.messages import HumanMessage, AIMessage
+from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 
 # Import specialized agents
 from agents.architect import get_architect_executor
